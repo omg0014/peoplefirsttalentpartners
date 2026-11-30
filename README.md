@@ -1,0 +1,115 @@
+# PeopleFirst Talent Partners — Website (Frontend)
+
+Marketing website for **PeopleFirst Talent Partners**: *Connecting Talent. Creating Futures.*
+
+This is **frontend only**. There is no backend, database, email or file storage. The forms validate input but **do not send or store anything**, and they say so on screen.
+
+## Tech stack
+
+React 19 · Vite 8 · Tailwind CSS 4 · React Router 7 · Framer Motion · Lucide icons · React Hook Form
+
+## Run locally
+
+Requires Node.js 20.19+ (or 22.12+).
+
+```bash
+cd frontend
+npm install
+npm run dev        # http://localhost:5173
+```
+
+## Build
+
+```bash
+npm run build      # outputs static files to dist/
+npm run preview    # serves dist/ at http://localhost:4173
+npm run lint       # oxlint
+```
+
+## Deploy
+
+`dist/` is a static single-page app. Any static host works, as long as unknown paths fall back to `index.html` (so `/about` etc. load correctly on refresh).
+
+| Host | What to do |
+| --- | --- |
+| **Netlify** | Build command `npm run build`, publish directory `dist`. `public/_redirects` already handles the SPA fallback. |
+| **Vercel** | Framework preset "Vite". `vercel.json` already handles the SPA fallback. |
+| **Cloudflare Pages** | Build `npm run build`, output `dist`. `_redirects` is supported. |
+| **Apache / Nginx / cPanel** | Upload `dist/` contents and add a rewrite of all unknown paths to `/index.html`. |
+
+## Project structure
+
+```
+src/
+  assets/            logo, logo mark, photography (WebP)
+  config/site.js     company name, contact details, navigation  ← edit contact info here
+  data/              all page content (services, industries, values, process, FAQs, images)
+  components/
+    common/          Button, SectionHeading, Reveal, PageHero, Logo, Seo, Tbc, Accordion…
+    layout/          TopBar, Header (with mobile drawer), Footer, Layout
+    sections/        homepage sections (hero, services, audiences, industries, process…)
+    cards/           ServiceCard, IndustryCard, ValueCard
+    forms/           field kit, FileUpload, Employer/Candidate/Contact forms, status panels
+  services/
+    forms.js         submission stub: the single integration point for a future backend
+    validation.js    shared validation rules and resume file checks
+  hooks/             useFormSubmission
+  pages/             Home, About, Services, Industries, Employers, Candidates, Contact, Privacy, Faqs, NotFound
+  routes/            AppRoutes (inner pages are code-split)
+  styles/index.css   design tokens (brand colours, fonts, shadows)
+```
+
+## Common edits
+
+- **Contact details:** fill in `src/config/site.js` → `contact`. Any value left `null` shows as "To be confirmed" on the Contact page and is hidden elsewhere. Adding `whatsapp` shows a WhatsApp button; adding `address` and `mapEmbedUrl` shows the map. Social links go in `social`.
+- **Content:** edit the files in `src/data/`. Every page reads from these.
+- **Photos:** replace files in `src/assets/images/` (keep the same names), or change the imports in `src/data/images.js`.
+- **Founder profiles:** `src/components/sections/FoundersSection.jsx` (currently monograms with "Profile pending approval").
+
+## Connecting forms later
+
+All three forms call `submitForm()` in `src/services/forms.js`, which currently returns `{ status: 'not_connected' }`. To go live, implement the request there (an example is in the comments) and set `FORMS_CONNECTED = true`. No UI component needs to change. Resume files arrive as a `File` object in `values.resume`, ready for `FormData`.
+
+## Brand system
+
+| Token | Hex | Use |
+| --- | --- | --- |
+| `navy` | #142B49 | Primary text, dark sections, primary buttons |
+| `teal` | #159A91 | Accents, icons, decorative |
+| `gold` | #C6A15B | Accents on navy, gold CTA buttons (navy text) |
+| `mist` | #F4F6F8 | Alternating section backgrounds |
+| white | #FFFFFF | Base |
+| `teal-700` / `gold-700` | #0F7C74 / #8A6A2C | Darker shades of the brand hues, used **only** where small text or button fills need WCAG AA contrast on white |
+
+Headings use Montserrat and body text uses Inter (Google Fonts). Animations respect the user's reduced-motion setting.
+
+## Sources and decisions
+
+Content comes from `PeopleFirst_Enhanced_Company_Profile.docx` (DOCX) and `PeopleFirst_Talent_Partners_Brand_and_Website_Proposal.pptx` (PPTX), following `plan.md`. Where the sources differ:
+
+| Topic | DOCX | PPTX / plan.md | Used on site |
+| --- | --- | --- | --- |
+| Hero headline | "The right talent. The right opportunities." | "The Right People. The Right Opportunities. A Stronger Future." | plan.md / PPTX |
+| Hero supporting line | — | PPTX: "…move forward in their careers"; plan.md: "…achieve their career goals" | plan.md |
+| Vision & mission | DOCX wording | Different PPTX wording | **DOCX** (approved) |
+| Core values | Integrity, Accountability, Continuous improvement (+ People first, Quality, Partnership) | Trust & Transparency, Commitment, Growth (+ same three) | plan.md names with the closest DOCX descriptions (approved) |
+| Services | Lateral hiring, Interview & offer coordination, Recruitment partnerships | Mid & senior-level hiring, Recruitment coordination | All 9, per plan.md |
+| Industries | 8 sectors, no Education | 9 sectors incl. Education & Training | plan.md's 9; DOCX's broader wording shown as the sector scope |
+| Sales & Marketing, HR & Admin, Customer Service | Listed as *functions* | Listed as *industries* | Shown as functions (Industries page) |
+| Contact details | None | Mockup image only (+91 98765 43210, looks like a dummy) | Placeholders (approved) |
+
+## Needs company approval before launch
+
+1. **Contact details:** official phone, email, office address, business hours, WhatsApp number, social profiles, map location.
+2. **Founder profiles:** designations, biographies, photographs for Tanuja Joshi and Namita Gupta.
+3. **Business identity:** registered legal name and establishment date (the documents say "Proposed establishment: 2026"; the site makes no "established" claim).
+4. **Industry coverage:** confirm the 9 sectors, especially *Education & Training* (PPTX only) and the scope of *Hospitality* (DOCX says "Hospitality, travel & facilities").
+5. **Service scope:** confirm all 9 services, seniority levels and locations offered at launch.
+6. **Privacy policy:** the page is a structured **draft** with "To be confirmed" items (consent, retention, sharing, security, rights, privacy contact).
+7. **FAQ answers:** drafted only from the documents; they need sign-off.
+8. **Proposal copy used on the homepage:** "Your Trusted Recruitment Partner", the About paragraph, "Growth Together", "Long-Term Partnerships" and the "Quality Talent · Business Growth · Lasting Partnerships" band come from the sample homepage in the PPTX (slide 9). Please confirm the company is comfortable presenting them as final.
+9. **Copy written for the site:** a few headings and connecting sentences (e.g. "Hiring is about people before it is about positions.", the candidate journey steps). None of them claim facts, but they should be approved.
+10. **Photography:** free-licence Unsplash images as placeholders; replace with approved or brand photography if available.
+11. **Commercial terms:** none shown (the site says terms are agreed per engagement).
+12. **Form handling:** secure backend, email notifications, resume storage and consent records still to be built.
+13. **Credibility assets:** no client logos, testimonials or placement statistics are shown; add them only when verified and authorised.
