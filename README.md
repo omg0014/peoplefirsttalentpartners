@@ -103,13 +103,13 @@ Content comes from `PeopleFirst_Enhanced_Company_Profile.docx` (DOCX) and `Peopl
 1. **Contact details:** official phone, email, office address, business hours, WhatsApp number, social profiles, map location.
 2. **Founder profiles:** designations, biographies, photographs for Tanuja Joshi and Namita Gupta.
 3. **Business identity:** registered legal name and establishment date (the documents say "Proposed establishment: 2026"; the site makes no "established" claim).
-4. **Industry coverage:** confirm the 9 sectors, especially *Education & Training* (PPTX only) and the scope of *Hospitality* (DOCX says "Hospitality, travel & facilities").
-5. **Service scope:** confirm all 9 services, seniority levels and locations offered at launch.
+4. **Industry coverage:** confirm the 10 sectors (including *Maritime & Shipping*), especially *Education & Training* (PPTX only) and the scope of *Hospitality* (DOCX says "Hospitality, travel & facilities").
+5. **Service scope:** confirm all 10 services, seniority levels and locations offered at launch. *Maritime, shipping & crewing* (ship crewing, manning, seafarer recruitment and placement, crew documentation, marine personnel coordination) was supplied by PeopleFirst in December 2026 and lightly edited for the site; please check the wording. It appears as a normal service and industry alongside the others.
 6. **Privacy policy:** the page is a structured **draft** with "To be confirmed" items (consent, retention, sharing, security, rights, privacy contact).
 7. **FAQ answers:** drafted only from the documents; they need sign-off.
 8. **Proposal copy used on the homepage:** "Your Trusted Recruitment Partner", the About paragraph, "Growth Together", "Long-Term Partnerships" and the "Quality Talent · Business Growth · Lasting Partnerships" band come from the sample homepage in the PPTX (slide 9). Please confirm the company is comfortable presenting them as final.
 9. **Copy written for the site:** a few headings and connecting sentences (e.g. "Hiring is about people before it is about positions.", the candidate journey steps). None of them claim facts, but they should be approved.
-10. **Photography:** free-licence Unsplash images as placeholders; replace with approved or brand photography if available.
+10. **Photography:** free-licence Unsplash images as placeholders (the maritime photos were chosen without visible shipping-line logos); replace with approved or brand photography if available.
 11. **Commercial terms:** none shown (the site says terms are agreed per engagement).
 12. **Form handling:** secure backend, email notifications, resume storage and consent records still to be built.
 13. **Credibility assets:** no client logos, testimonials or placement statistics are shown; add them only when verified and authorised.

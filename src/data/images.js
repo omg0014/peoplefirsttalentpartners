@@ -20,6 +20,7 @@ import heroTeamIndia from '../assets/images/hero-team-india.webp'
 import teamLaptopCity from '../assets/images/team-laptop-city.webp'
 import candidateSkyline from '../assets/images/candidate-skyline.webp'
 import mumbaiSkyline from '../assets/images/mumbai-skyline.webp'
+import maritimeCrew from '../assets/images/maritime-crew.webp'
 
 import manufacturing from '../assets/images/industries/manufacturing.webp'
 import it from '../assets/images/industries/it.webp'
@@ -30,6 +31,7 @@ import logistics from '../assets/images/industries/logistics.webp'
 import hospitality from '../assets/images/industries/hospitality.webp'
 import education from '../assets/images/industries/education.webp'
 import construction from '../assets/images/industries/construction.webp'
+import maritime from '../assets/images/industries/maritime.webp'
 
 export const images = {
   consultation,
@@ -48,6 +50,7 @@ export const images = {
   teamLaptopCity,
   candidateSkyline,
   mumbaiSkyline,
+  maritimeCrew,
 }
 
 export const industryImages = {
@@ -60,4 +63,5 @@ export const industryImages = {
   hospitality,
   education,
   construction,
+  maritime,
 }

@@ -5,6 +5,7 @@ import IconBadge from '../common/IconBadge'
 /** Compact service card used on the home page and related lists. */
 export default function ServiceCard({ service, index }) {
   const { id, title, icon, summary } = service
+
   return (
     <Link
       to={`/services#${id}`}
@@ -28,3 +29,4 @@ export default function ServiceCard({ service, index }) {
     </Link>
   )
 }
+

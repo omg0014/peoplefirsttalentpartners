@@ -4,8 +4,10 @@
  * broader wording from the Company Profile (DOCX) "04 / Coverage" where it
  * exists. "Education & Training" appears only in the PPTX; the DOCX does not
  * list it. Both documents say coverage is confirmed per engagement.
+ * "Maritime & Shipping" was supplied directly by PeopleFirst (December 2026).
  */
 import {
+  Anchor,
   ConciergeBell,
   Cpu,
   Factory,
@@ -86,6 +88,13 @@ export const industries = [
     scope: 'Construction & infrastructure',
     icon: HardHat,
     image: industryImages.construction,
+  },
+  {
+    id: 'maritime-shipping',
+    name: 'Maritime & Shipping',
+    scope: 'Ship crewing, manning & seafarer recruitment',
+    icon: Anchor,
+    image: industryImages.maritime,
   },
 ]
 

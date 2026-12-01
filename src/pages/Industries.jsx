@@ -14,7 +14,7 @@ export default function Industries() {
     <>
       <Seo
         title="Industries We Serve"
-        description="Recruitment support across manufacturing, IT, BFSI, healthcare, retail, logistics, hospitality, education and construction, with coverage confirmed for each engagement."
+        description="Recruitment support across manufacturing, IT, BFSI, healthcare, retail, logistics, hospitality, education, construction, and maritime and shipping, with coverage confirmed for each engagement."
       />
       <PageHero
         crumb="Industries We Serve"

@@ -4,6 +4,9 @@
  * Proposal (PPTX) slide 5 "Recruitment services". Where both documents
  * describe the same service, `summary` and `detail` carry each wording.
  * Do not add services here that the company has not confirmed.
+ *
+ * "Maritime, shipping & crewing" was supplied directly by PeopleFirst
+ * (December 2026) and is not in the DOCX/PPTX.
  */
 import {
   ArrowRightLeft,
@@ -11,6 +14,7 @@ import {
   CalendarCheck,
   Handshake,
   MessagesSquare,
+  Ship,
   TrendingUp,
   UserSearch,
   UsersRound,
@@ -130,6 +134,24 @@ export const services = [
       'Recurring hiring needs',
     ],
     image: images.handshake,
+  },
+  {
+    id: 'maritime-shipping-crewing',
+    title: 'Maritime, shipping & crewing',
+    icon: Ship,
+    summary:
+      'Specialised crewing, manning and seafarer recruitment support for shipping and maritime organisations.',
+    detail:
+      'Alongside our core recruitment services, we provide specialised maritime and shipping support, from ship crewing and manning solutions to seafarer recruitment, placement, crew documentation and the coordination of marine personnel.',
+    includes: [
+      'Ship crewing',
+      'Manning solutions',
+      'Seafarer recruitment & placement',
+      'Crew documentation',
+      'Marine personnel coordination',
+      'Associated maritime support services',
+    ],
+    image: images.maritimeCrew,
   },
 ]
 

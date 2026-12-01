@@ -15,7 +15,7 @@ export default function Services() {
     <>
       <Seo
         title="Our Services"
-        description="End-to-end recruitment, permanent staffing, bulk hiring, mid and senior-level hiring, lateral hiring, talent sourcing and screening, and recruitment coordination."
+        description="End-to-end recruitment, permanent staffing, bulk hiring, mid and senior-level hiring, lateral hiring, talent sourcing and screening, recruitment coordination, and specialised maritime, shipping and crewing services."
       />
       <PageHero
         crumb="Our Services"
