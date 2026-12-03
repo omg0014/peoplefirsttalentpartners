@@ -24,18 +24,18 @@ export const navigation = [
     label: 'For Employers',
     to: '/employers',
     children: [
-      { label: 'Hiring enquiry', to: '/employers#enquiry', icon: BriefcaseBusiness },
-      { label: 'Recruitment solutions', to: '/employers#solutions', icon: ListChecks },
+      { label: 'Hiring Enquiry', to: '/employers#enquiry', icon: BriefcaseBusiness },
+      { label: 'Recruitment Solutions', to: '/employers#solutions', icon: ListChecks },
       { label: 'Why PeopleFirst', to: '/employers#benefits', icon: Sparkles },
-      { label: 'Hiring process', to: '/employers#process', icon: Route },
+      { label: 'Hiring Process', to: '/employers#process', icon: Route },
     ],
   },
   {
     label: 'For Candidates',
     to: '/candidates',
     children: [
-      { label: 'Submit your resume', to: '/candidates#apply', icon: FileText },
-      { label: 'How it works', to: '/candidates#how-it-works', icon: Footprints },
+      { label: 'Submit Your Resume', to: '/candidates#apply', icon: FileText },
+      { label: 'How It Works', to: '/candidates#how-it-works', icon: Footprints },
       { label: 'Candidate FAQs', to: '/faqs', icon: CircleHelp },
     ],
   },

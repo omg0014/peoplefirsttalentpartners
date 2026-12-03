@@ -22,16 +22,16 @@ export default function Employers() {
       />
       <PageHero
         crumb="For Employers"
-        eyebrow="For employers"
-        title="Build a stronger team with the right recruitment partner."
+        eyebrow="For Employers"
+        title="Build a Stronger Team With the Right Recruitment Partner."
         description="Share the roles, timelines and skills you need, and we can discuss a suitable approach for your requirement."
         image={images.teamLaptopCity}
       >
         <Button href="#enquiry" variant="gold" size="lg" arrow>
-          Share your hiring requirement
+          Share Your Hiring Requirement
         </Button>
         <Button to="/services" variant="outline" size="lg">
-          Our services
+          Our Services
         </Button>
       </PageHero>
 
@@ -43,15 +43,15 @@ export default function Employers() {
               <img src={images.teamWhiteboard} alt="A hiring team planning requirements together" loading="lazy" decoding="async" className="aspect-[4/5] w-full object-cover" />
             </div>
             <div className="absolute -right-4 -bottom-6 max-w-[260px] rounded-xl bg-white p-5 shadow-[var(--shadow-lift)] sm:-right-8">
-              <p className="font-display text-xs font-semibold tracking-[0.14em] text-teal-700 uppercase">Your recruitment partner</p>
+              <p className="font-display text-xs font-semibold tracking-[0.14em] text-teal-700 uppercase">Your Recruitment Partner</p>
               <p className="mt-2 font-display text-base leading-snug font-semibold text-navy">Scope, timelines and deliverables agreed for each assignment.</p>
             </div>
           </Reveal>
           <div className="lg:col-span-7">
             <Reveal>
-              <p className="eyebrow text-gold-700">How we support organisations</p>
+              <p className="eyebrow text-gold-700">How We Support Organisations</p>
               <h2 id="support-title" className="mt-4 text-3xl leading-[1.15] font-bold sm:text-4xl lg:text-[2.6rem]">
-                From manpower requirement to joining day.
+                From Manpower Requirement to Joining Day.
               </h2>
               <p className="prose-body mt-5">
                 We work alongside HR teams and hiring managers to understand each requirement, find relevant talent and
@@ -64,8 +64,8 @@ export default function Employers() {
             <Reveal delay={0.15}>
               <div className="mt-10 grid gap-4 sm:grid-cols-2">
                 {[
-                  { icon: ClipboardList, k: 'What to share', v: employerExchange.share },
-                  { icon: MessagesSquare, k: 'What to expect', v: employerExchange.expect },
+                  { icon: ClipboardList, k: 'What to Share', v: employerExchange.share },
+                  { icon: MessagesSquare, k: 'What to Expect', v: employerExchange.expect },
                 ].map(({ icon: Icon, k, v }) => (
                   <div key={k} className="rounded-xl bg-mist p-6 ring-1 ring-line">
                     <Icon aria-hidden="true" className="size-5 text-teal-700" strokeWidth={1.75} />
@@ -83,8 +83,8 @@ export default function Employers() {
       <section id="solutions" className="section bg-mist" aria-label="Recruitment solutions">
         <div className="container-site">
           <SectionHeading
-            eyebrow="Recruitment solutions"
-            title="Support for every kind of hiring need."
+            eyebrow="Recruitment Solutions"
+            title="Support for Every Kind of Hiring Need."
             description="From a single specialist role to multi-vacancy hiring drives."
           />
           <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -103,8 +103,8 @@ export default function Employers() {
         <div className="container-site">
           <SectionHeading
             tone="dark"
-            eyebrow="Why employers choose PeopleFirst"
-            title="A partner focused on relevance, not volume."
+            eyebrow="Why Employers Choose PeopleFirst"
+            title="A Partner Focused on Relevance, Not Volume."
             align="center"
           />
           <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-6">
@@ -119,8 +119,8 @@ export default function Employers() {
 
       <ProcessSection
         id="process"
-        eyebrow="Hiring process"
-        title="A structured recruitment journey."
+        eyebrow="Hiring Process"
+        title="A Structured Recruitment Journey."
         description="Eight clear stages, with progress reporting agreed at the start of each assignment."
       />
 
@@ -129,16 +129,16 @@ export default function Employers() {
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-4">
             <Reveal className="lg:sticky lg:top-32">
-              <p className="eyebrow text-gold-700">Hiring enquiry</p>
+              <p className="eyebrow text-gold-700">Hiring Enquiry</p>
               <h2 id="enquiry-title" className="mt-4 text-3xl leading-[1.15] font-bold sm:text-4xl">
-                Share your hiring requirement.
+                Share Your Hiring Requirement.
               </h2>
               <p className="prose-body mt-5">
                 Tell us about the role, number of vacancies, location and timelines, and we can discuss a suitable
                 approach.
               </p>
               <div className="mt-8 rounded-xl bg-navy p-6 text-white">
-                <h3 className="font-display text-sm font-semibold tracking-[0.14em] text-gold uppercase">Our quality practices</h3>
+                <h3 className="font-display text-sm font-semibold tracking-[0.14em] text-gold uppercase">Our Quality Practices</h3>
                 <CheckList tone="dark" items={qualityPractices} className="mt-5 text-sm" />
               </div>
             </Reveal>

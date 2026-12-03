@@ -87,27 +87,27 @@ export const process = [
 
 export const whyChoose = [
   {
-    title: 'Founder-led expertise',
+    title: 'Founder-Led Expertise',
     icon: UserRoundCheck,
     text: 'Practical recruitment consultancy experience across the hiring lifecycle.',
   },
   {
-    title: 'Flexible delivery',
+    title: 'Flexible Delivery',
     icon: Layers,
     text: 'Support for individual roles and multi-vacancy requirements.',
   },
   {
-    title: 'Wider reach',
+    title: 'Wider Reach',
     icon: MapPinned,
     text: 'A pan-India sourcing approach, subject to assignment scope.',
   },
   {
-    title: 'Clear communication',
+    title: 'Clear Communication',
     icon: MessageSquareText,
     text: 'Defined coordination, updates and expectations.',
   },
   {
-    title: 'Human approach',
+    title: 'Human Approach',
     icon: HeartHandshake,
     text: 'Respectful engagement with both employers and candidates.',
   },

@@ -19,13 +19,13 @@ export default function Services() {
       />
       <PageHero
         crumb="Our Services"
-        eyebrow="Our services"
-        title="Recruitment that fits your business."
+        eyebrow="Our Services"
+        title="Recruitment That Fits Your Business."
         description="Flexible recruitment support, with scope, timelines and deliverables agreed for each assignment."
         image={images.presentation}
       >
         <Button to="/employers#enquiry" variant="navy" size="lg" arrow>
-          Share a requirement
+          Share a Requirement
         </Button>
       </PageHero>
 
@@ -78,8 +78,8 @@ export default function Services() {
                     <CheckList items={s.includes} columns={2} className="mt-7" />
                     <div className="mt-9 flex flex-wrap gap-3">
                       <Button to="/employers#enquiry" variant="navy" arrow>
-                        <span className="sm:hidden">Enquire now</span>
-                        <span className="hidden sm:inline">Enquire about {s.title.toLowerCase()}</span>
+                        <span className="sm:hidden">Enquire Now</span>
+                        <span className="hidden sm:inline">Enquire About {s.title}</span>
                       </Button>
                     </div>
                   </Reveal>
@@ -95,8 +95,8 @@ export default function Services() {
         <div className="container-site grid items-center gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <SectionHeading
-              eyebrow="Ways to work together"
-              title="Engagement shaped around your requirement."
+              eyebrow="Ways to Work Together"
+              title="Engagement Shaped Around Your Requirement."
               description="Engagement models may be explored based on client needs and delivery capacity. Commercial terms are agreed separately."
             />
           </div>

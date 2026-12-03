@@ -6,7 +6,7 @@
  */
 export const faqGroups = [
   {
-    title: 'For employers',
+    title: 'For Employers',
     items: [
       {
         q: 'What recruitment support does PeopleFirst offer?',
@@ -31,7 +31,7 @@ export const faqGroups = [
     ],
   },
   {
-    title: 'For candidates',
+    title: 'For Candidates',
     items: [
       {
         q: 'What should I share with PeopleFirst?',
@@ -52,7 +52,7 @@ export const faqGroups = [
     ],
   },
   {
-    title: 'Privacy & data',
+    title: 'Privacy & Data',
     items: [
       {
         q: 'How will my information be used?',

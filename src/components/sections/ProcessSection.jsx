@@ -13,8 +13,8 @@ const ease = [0.22, 1, 0.36, 1]
  */
 export default function ProcessSection({
   id,
-  eyebrow = 'How we work',
-  title = 'A clear path from brief to joining.',
+  eyebrow = 'How We Work',
+  title = 'A Clear Path From Brief to Joining.',
   description = 'Our recruitment workflow keeps employers and candidates informed at every agreed stage.',
   tone = 'light',
 }) {

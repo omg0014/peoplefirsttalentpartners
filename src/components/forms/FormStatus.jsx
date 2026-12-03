@@ -55,7 +55,7 @@ export function SubmissionResult({ result, onEdit, onReset, extra }) {
           className="inline-flex items-center justify-center gap-2 rounded-md bg-navy px-5 py-3 font-display text-sm font-semibold text-white transition-colors hover:bg-navy-deep"
         >
           <SquarePen aria-hidden="true" className="size-4" />
-          Back to my details
+          Back to My Details
         </button>
         <button
           type="button"
@@ -63,7 +63,7 @@ export function SubmissionResult({ result, onEdit, onReset, extra }) {
           className="inline-flex items-center justify-center gap-2 rounded-md border border-line px-5 py-3 font-display text-sm font-semibold text-navy transition-colors hover:border-navy"
         >
           <RotateCcw aria-hidden="true" className="size-4" />
-          Clear the form
+          Clear the Form
         </button>
       </div>
     </div>

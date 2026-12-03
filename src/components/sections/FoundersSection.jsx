@@ -21,7 +21,7 @@ export default function FoundersSection({ tone = 'mist', showHeading = true }) {
       <div className="container-site grid items-center gap-14 lg:grid-cols-12">
         {showHeading && (
           <div className="lg:col-span-5">
-            <SectionHeading eyebrow="Meet the founders" title="Led by people who know recruitment." description={foundersNote} />
+            <SectionHeading eyebrow="Meet the Founders" title="Led by People Who Know Recruitment." description={foundersNote} />
           </div>
         )}
         <ul className={`grid gap-6 sm:grid-cols-2 ${showHeading ? 'lg:col-span-7' : 'lg:col-span-12'}`}>
@@ -47,7 +47,7 @@ export default function FoundersSection({ tone = 'mist', showHeading = true }) {
                   <p className="mt-5 leading-relaxed text-muted">
                     Individual biography, designation and photograph will be added after confirmation.
                   </p>
-                  <Tbc className="mt-5">Profile pending approval</Tbc>
+                  <Tbc className="mt-5">Profile Pending Approval</Tbc>
                 </div>
               </article>
             </Reveal>

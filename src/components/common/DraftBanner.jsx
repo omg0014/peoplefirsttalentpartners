@@ -1,6 +1,6 @@
 import { FileWarning } from 'lucide-react'
 
-export default function DraftBanner({ title = 'Draft — pending company approval', children }) {
+export default function DraftBanner({ title = 'Draft — Pending Company Approval', children }) {
   return (
     <div role="note" className="flex items-start gap-4 rounded-xl border border-gold/50 bg-gold-soft p-5 sm:p-6">
       <FileWarning aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-gold-700" />

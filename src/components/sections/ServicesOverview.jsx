@@ -10,13 +10,13 @@ export default function ServicesOverview() {
       <div className="container-site">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
-            eyebrow="Our solutions"
-            title="Hiring support built around your needs."
+            eyebrow="Our Solutions"
+            title="Hiring Support Built Around Your Needs."
             description="Flexible recruitment support, with scope, timelines and deliverables agreed for each assignment."
           />
           <Reveal className="shrink-0">
             <Button to="/services" variant="outline" arrow>
-              Explore all services
+              Explore All Services
             </Button>
           </Reveal>
         </div>

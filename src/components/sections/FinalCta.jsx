@@ -7,18 +7,18 @@ import { images } from '../../data/images'
 const panels = [
   {
     icon: BriefcaseBusiness,
-    title: 'Looking to hire?',
+    title: 'Looking to Hire?',
     text: 'Share your job description, hiring volume, location and timelines, and we can discuss a suitable approach.',
-    cta: { label: 'Hiring enquiry', to: '/employers#enquiry' },
+    cta: { label: 'Hiring Enquiry', to: '/employers#enquiry' },
     image: images.employersBuilding,
     overlay: 'from-navy via-navy/90 to-navy/60',
     button: 'gold',
   },
   {
     icon: FileText,
-    title: 'Exploring your next opportunity?',
+    title: 'Exploring Your Next Opportunity?',
     text: 'Share your experience, resume and career preferences so we can connect you when a relevant role exists.',
-    cta: { label: 'Submit your resume', to: '/candidates#apply' },
+    cta: { label: 'Submit Your Resume', to: '/candidates#apply' },
     image: images.candidatesCareer,
     overlay: 'from-teal-700 via-teal-700/90 to-teal-700/60',
     button: 'navy',
@@ -29,7 +29,7 @@ export default function FinalCta() {
   return (
     <section className="section" aria-label="Get started">
       <div className="container-site">
-        <SectionHeading eyebrow="Let's connect" title="Your next step starts here." align="center" />
+        <SectionHeading eyebrow="Let's Connect" title="Your Next Step Starts Here." align="center" />
         <div className="mt-14 grid gap-6 lg:grid-cols-2">
           {panels.map(({ icon: Icon, title, text, cta, image, overlay, button }, i) => (
             <Reveal key={title} delay={i * 0.1}>

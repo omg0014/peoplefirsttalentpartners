@@ -61,19 +61,19 @@ export default function CandidateApplicationForm() {
       </PreviewNotice>
 
       <div className="grid gap-5 sm:grid-cols-2">
-        <Input label="Full name" required autoComplete="name" error={errors.fullName?.message}
+        <Input label="Full Name" required autoComplete="name" error={errors.fullName?.message}
           {...register('fullName', rules.name)} />
-        <Input label="Phone number" required type="tel" inputMode="tel" autoComplete="tel" placeholder="+91"
+        <Input label="Phone Number" required type="tel" inputMode="tel" autoComplete="tel" placeholder="+91"
           error={errors.phone?.message} {...register('phone', rules.phone)} />
         <Input label="Email" type="email" autoComplete="email" error={errors.email?.message}
           {...register('email', rules.email(false))} />
-        <Input label="Current location" required placeholder="City / state" autoComplete="address-level2"
+        <Input label="Current Location" required placeholder="City / state" autoComplete="address-level2"
           error={errors.currentLocation?.message} {...register('currentLocation', rules.required('your current location'))} />
         <Select label="Experience" required options={experienceOptions} error={errors.experience?.message}
           {...register('experience', { required: 'Please select your experience.' })} />
-        <Input label="Preferred role" required placeholder="e.g. Customer Service Executive"
+        <Input label="Preferred Role" required placeholder="e.g. Customer Service Executive"
           error={errors.preferredRole?.message} {...register('preferredRole', rules.required('your preferred role'))} />
-        <Input label="Preferred location" required placeholder="City / state, or open to relocate"
+        <Input label="Preferred Location" required placeholder="City / state, or open to relocate"
           className="sm:col-span-2" error={errors.preferredLocation?.message}
           {...register('preferredLocation', rules.required('your preferred location'))} />
       </div>
@@ -87,7 +87,7 @@ export default function CandidateApplicationForm() {
         )}
       />
 
-      <Textarea label="Additional information" rows={4}
+      <Textarea label="Additional Information" rows={4}
         placeholder="Notice period, availability, key skills or anything else you would like to share."
         error={errors.additionalInfo?.message}
         {...register('additionalInfo', { maxLength: { value: 2000, message: 'Please keep this under 2,000 characters.' } })} />
@@ -116,7 +116,7 @@ export default function CandidateApplicationForm() {
           className="inline-flex items-center justify-center gap-2 rounded-md bg-teal-700 px-7 py-4 font-display text-sm font-semibold text-white shadow-[0_8px_20px_-10px_rgb(15_124_116/0.8)] transition-all hover:-translate-y-0.5 hover:bg-navy disabled:opacity-60"
         >
           <Send aria-hidden="true" className="size-4" />
-          Submit your resume
+          Submit Your Resume
         </button>
       </div>
     </form>

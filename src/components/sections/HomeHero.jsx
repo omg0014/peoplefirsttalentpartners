@@ -104,7 +104,7 @@ export default function HomeHero() {
             <span className="inline-flex size-8 items-center justify-center rounded-full bg-gold-metal text-navy">
               <MapPinned aria-hidden="true" className="size-4" />
             </span>
-            Pan-India hiring approach
+            Pan-India Hiring Approach
           </div>
         </motion.div>
       </div>

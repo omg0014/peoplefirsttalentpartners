@@ -22,7 +22,7 @@ export default function About() {
       <PageHero
         crumb="About Us"
         eyebrow="About PeopleFirst"
-        title="Built around people. Powered by partnership."
+        title="Built Around People. Powered by Partnership."
         description="A people-centred recruitment and talent acquisition consultancy with a pan-India hiring approach."
         image={images.heroTeamIndia}
       />
@@ -32,9 +32,9 @@ export default function About() {
         <div className="container-site grid gap-14 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <Reveal>
-              <p className="eyebrow text-gold-700">Our story</p>
+              <p className="eyebrow text-gold-700">Our Story</p>
               <h2 id="story-title" className="mt-4 text-3xl leading-[1.15] font-bold sm:text-4xl lg:text-[2.75rem]">
-                Hiring is about people before it is about positions.
+                Hiring Is About People Before It Is About Positions.
               </h2>
             </Reveal>
             <Reveal delay={0.1} className="mt-10 hidden lg:block">
@@ -64,8 +64,8 @@ export default function About() {
         <div className="absolute inset-0 -z-10" style={{ background: 'radial-gradient(50% 80% at 0% 0%, rgb(21 154 145 / 0.25), transparent 70%)' }} aria-hidden="true" />
         <div className="container-site grid gap-6 md:grid-cols-2">
           {[
-            { icon: Eye, label: 'Our vision', text: vision },
-            { icon: Compass, label: 'Our mission', text: mission },
+            { icon: Eye, label: 'Our Vision', text: vision },
+            { icon: Compass, label: 'Our Mission', text: mission },
           ].map(({ icon: Icon, label, text }, i) => (
             <Reveal key={label} delay={i * 0.1}>
               <article className="h-full rounded-2xl border border-white/10 bg-white/[0.04] p-8 sm:p-10">
@@ -84,8 +84,8 @@ export default function About() {
       <section className="section bg-mist" aria-label="Core values">
         <div className="container-site">
           <SectionHeading
-            eyebrow="Core values"
-            title="The principles behind every placement."
+            eyebrow="Core Values"
+            title="The Principles Behind Every Placement."
             description="Six values guide how we work with employers, candidates and each other."
             align="center"
           />
@@ -107,7 +107,7 @@ export default function About() {
               <span className="inline-flex size-12 items-center justify-center rounded-lg bg-teal/10 text-teal-700" aria-hidden="true">
                 <HeartHandshake className="size-5" strokeWidth={1.75} />
               </span>
-              <h2 className="mt-6 text-2xl font-bold sm:text-3xl">Our people-first philosophy</h2>
+              <h2 className="mt-6 text-2xl font-bold sm:text-3xl">Our People-First Philosophy</h2>
               <p className="prose-body mt-4">
                 Recruitment works best when everyone is treated with respect. We respect the time, aspirations and needs
                 of employers and candidates, communicate clearly, and prioritise relevance and suitability over profile
@@ -128,7 +128,7 @@ export default function About() {
               <span className="inline-flex size-12 items-center justify-center rounded-lg bg-gold-metal text-navy" aria-hidden="true">
                 <Handshake className="size-5" strokeWidth={1.75} />
               </span>
-              <h2 className="mt-6 text-2xl font-bold text-white sm:text-3xl">Our partnership approach</h2>
+              <h2 className="mt-6 text-2xl font-bold text-white sm:text-3xl">Our Partnership Approach</h2>
               <p className="mt-4 leading-relaxed text-white/75 sm:text-[1.0625rem]">
                 We work collaboratively with HR teams and hiring managers, with scope, timelines and deliverables agreed
                 for each assignment. Our proposed reporting and quality practices:
@@ -140,7 +140,7 @@ export default function About() {
         <Reveal className="container-site mt-12 flex flex-col items-center gap-5 text-center">
           <p className="font-display text-2xl font-semibold text-navy sm:text-3xl">{site.brandLine}</p>
           <Button to="/services" variant="outline" arrow>
-            See how we can help
+            See How We Can Help
           </Button>
         </Reveal>
       </section>

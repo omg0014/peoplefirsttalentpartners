@@ -25,7 +25,7 @@ import { images } from './images'
 export const services = [
   {
     id: 'end-to-end-recruitment',
-    title: 'End-to-end recruitment',
+    title: 'End-to-End Recruitment',
     icon: Workflow,
     summary: 'From requirement discovery and sourcing to selection and joining coordination.',
     detail:
@@ -41,7 +41,7 @@ export const services = [
   },
   {
     id: 'permanent-staffing',
-    title: 'Permanent staffing',
+    title: 'Permanent Staffing',
     icon: BriefcaseBusiness,
     summary: 'Role-aligned sourcing and screening for long-term employment requirements.',
     detail:
@@ -55,7 +55,7 @@ export const services = [
   },
   {
     id: 'bulk-hiring',
-    title: 'Bulk hiring',
+    title: 'Bulk Hiring',
     icon: UsersRound,
     summary: 'Structured candidate pipelines and coordination for multiple vacancies and hiring drives.',
     detail: 'Structured sourcing and coordination for multiple vacancies and high-volume requirements.',
@@ -64,7 +64,7 @@ export const services = [
   },
   {
     id: 'mid-senior-hiring',
-    title: 'Mid & senior-level hiring',
+    title: 'Mid & Senior-Level Hiring',
     icon: TrendingUp,
     summary: 'Search and shortlisting for specialist, supervisory, managerial and senior positions.',
     detail:
@@ -74,7 +74,7 @@ export const services = [
   },
   {
     id: 'talent-sourcing-screening',
-    title: 'Talent sourcing & screening',
+    title: 'Talent Sourcing & Screening',
     icon: UserSearch,
     summary: 'Profile identification, preliminary evaluation and relevant shortlist preparation.',
     detail: 'Candidate pipeline development and evaluation against role requirements.',
@@ -88,7 +88,7 @@ export const services = [
   },
   {
     id: 'recruitment-coordination',
-    title: 'Recruitment coordination',
+    title: 'Recruitment Coordination',
     icon: MessagesSquare,
     summary: 'Communication and coordination between clients and candidates through the hiring process.',
     detail:
@@ -102,7 +102,7 @@ export const services = [
   },
   {
     id: 'lateral-hiring',
-    title: 'Lateral hiring',
+    title: 'Lateral Hiring',
     icon: ArrowRightLeft,
     summary: 'Targeted searches for experienced professionals across functions and seniority levels.',
     detail:
@@ -112,7 +112,7 @@ export const services = [
   },
   {
     id: 'interview-offer-coordination',
-    title: 'Interview & offer coordination',
+    title: 'Interview & Offer Coordination',
     icon: CalendarCheck,
     summary: 'Scheduling, feedback follow-up, selection communication and joining support.',
     detail:
@@ -122,7 +122,7 @@ export const services = [
   },
   {
     id: 'recruitment-partnerships',
-    title: 'Recruitment partnerships',
+    title: 'Recruitment Partnerships',
     icon: Handshake,
     summary:
       'Collaborative planning with HR teams and hiring managers to understand recurring hiring needs.',
@@ -137,7 +137,7 @@ export const services = [
   },
   {
     id: 'maritime-shipping-crewing',
-    title: 'Maritime, shipping & crewing',
+    title: 'Maritime, Shipping & Crewing',
     icon: Ship,
     summary:
       'Specialised crewing, manning and seafarer recruitment support for shipping and maritime organisations.',
@@ -157,7 +157,7 @@ export const services = [
 
 /** Engagement models (DOCX): presented as possibilities, not commitments. */
 export const engagementModels = [
-  'Role-based recruitment',
-  'Multi-vacancy hiring projects',
-  'Ongoing recruitment support',
+  'Role-Based Recruitment',
+  'Multi-Vacancy Hiring Projects',
+  'Ongoing Recruitment Support',
 ]

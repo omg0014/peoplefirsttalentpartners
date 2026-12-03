@@ -44,26 +44,26 @@ export default function EmployerEnquiryForm() {
     <form onSubmit={handleSubmit(submit)} noValidate className="space-y-6" aria-label="Hiring enquiry">
       <PreviewNotice />
       <div className="grid gap-5 sm:grid-cols-2">
-        <Input label="Company name" required autoComplete="organization" error={errors.companyName?.message}
+        <Input label="Company Name" required autoComplete="organization" error={errors.companyName?.message}
           {...register('companyName', rules.name)} />
-        <Input label="Contact person" required autoComplete="name" error={errors.contactPerson?.message}
+        <Input label="Contact Person" required autoComplete="name" error={errors.contactPerson?.message}
           {...register('contactPerson', rules.name)} />
         <Input label="Designation" required autoComplete="organization-title" error={errors.designation?.message}
           {...register('designation', rules.required('your designation'))} />
-        <Input label="Phone number" required type="tel" inputMode="tel" autoComplete="tel" placeholder="+91"
+        <Input label="Phone Number" required type="tel" inputMode="tel" autoComplete="tel" placeholder="+91"
           error={errors.phone?.message} {...register('phone', rules.phone)} />
-        <Input label="Work email" required type="email" autoComplete="email" error={errors.email?.message}
+        <Input label="Work Email" required type="email" autoComplete="email" error={errors.email?.message}
           className="sm:col-span-2" {...register('email', rules.email(true))} />
       </div>
 
       <div className="border-t border-line pt-6">
-        <p className="font-display text-xs font-semibold tracking-[0.16em] text-gold-700 uppercase">Hiring requirement</p>
+        <p className="font-display text-xs font-semibold tracking-[0.16em] text-gold-700 uppercase">Hiring Requirement</p>
         <div className="mt-5 grid gap-5 sm:grid-cols-2">
           <Select label="Industry" required options={[...industries.map((i) => i.name), 'Other']}
             error={errors.industry?.message} {...register('industry', { required: 'Please select an industry.' })} />
-          <Input label="Job role" required placeholder="e.g. Sales Manager" error={errors.jobRole?.message}
+          <Input label="Job Role" required placeholder="e.g. Sales Manager" error={errors.jobRole?.message}
             {...register('jobRole', rules.required('the job role'))} />
-          <Input label="Number of vacancies" required type="number" inputMode="numeric" min="1"
+          <Input label="Number of Vacancies" required type="number" inputMode="numeric" min="1"
             error={errors.vacancies?.message}
             {...register('vacancies', {
               required: 'Please enter the number of vacancies.',
@@ -71,9 +71,9 @@ export default function EmployerEnquiryForm() {
               max: { value: 10000, message: 'Please enter a realistic number.' },
               pattern: { value: /^\d+$/, message: 'Please enter a whole number.' },
             })} />
-          <Input label="Hiring location" required placeholder="City / state" autoComplete="address-level2"
+          <Input label="Hiring Location" required placeholder="City / state" autoComplete="address-level2"
             error={errors.location?.message} {...register('location', rules.required('the hiring location'))} />
-          <Textarea label="Additional requirements" className="sm:col-span-2" rows={5}
+          <Textarea label="Additional Requirements" className="sm:col-span-2" rows={5}
             placeholder="Experience, skills, compensation range, timelines or anything else we should know."
             error={errors.requirements?.message}
             {...register('requirements', { maxLength: { value: 2000, message: 'Please keep this under 2,000 characters.' } })} />
@@ -90,7 +90,7 @@ export default function EmployerEnquiryForm() {
           className="inline-flex items-center justify-center gap-2 rounded-md bg-navy px-7 py-4 font-display text-sm font-semibold text-white shadow-[0_8px_20px_-10px_rgb(20_43_73/0.7)] transition-all hover:-translate-y-0.5 hover:bg-navy-deep disabled:opacity-60"
         >
           <Send aria-hidden="true" className="size-4" />
-          Share hiring requirement
+          Share Hiring Requirement
         </button>
       </div>
     </form>

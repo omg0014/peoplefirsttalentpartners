@@ -41,8 +41,8 @@ export default function Contact() {
       <Seo title="Contact Us" description="Get in touch with PeopleFirst Talent Partners for hiring enquiries, resume submissions and partnership discussions." />
       <PageHero
         crumb="Contact Us"
-        eyebrow="Contact us"
-        title="Let's start a conversation."
+        eyebrow="Contact Us"
+        title="Let's Start a Conversation."
         description="Whether you are hiring or exploring your next opportunity, we would be glad to hear from you."
         image={images.office}
       />
@@ -55,15 +55,15 @@ export default function Contact() {
                 <path d="M0 400 C 80 240, 200 120, 400 60" stroke="#C6A15B" strokeWidth="2" opacity="0.6" />
                 <path d="M0 360 C 90 220, 210 110, 400 20" stroke="#159A91" strokeWidth="6" opacity="0.4" />
               </svg>
-              <h2 className="text-2xl font-bold text-white sm:text-3xl">Contact details</h2>
+              <h2 className="text-2xl font-bold text-white sm:text-3xl">Contact Details</h2>
               <p className="mt-3 leading-relaxed text-white/70">
                 Official contact details will appear here once confirmed by PeopleFirst Talent Partners.
               </p>
               <ul className="mt-6 divide-y divide-white/10 border-t border-white/10">
                 <ContactItem icon={Phone} label="Phone" value={phone} href={phone ? `tel:${phone.replace(/\s/g, '')}` : undefined} />
                 <ContactItem icon={Mail} label="Email" value={email} href={email ? `mailto:${email}` : undefined} />
-                <ContactItem icon={MapPin} label="Office address" value={address} />
-                <ContactItem icon={Clock} label="Business hours" value={hours} />
+                <ContactItem icon={MapPin} label="Office Address" value={address} />
+                <ContactItem icon={Clock} label="Business Hours" value={hours} />
               </ul>
               {whatsapp && (
                 <Button href={`https://wa.me/${whatsapp}`} variant="gold" className="mt-6" target="_blank" rel="noopener noreferrer">
@@ -87,7 +87,7 @@ export default function Contact() {
 
           <Reveal delay={0.1} className="lg:col-span-7">
             <div className="h-full rounded-2xl bg-white p-6 shadow-[var(--shadow-card)] ring-1 ring-line sm:p-10">
-              <h2 className="text-2xl font-bold sm:text-3xl">Send us a message</h2>
+              <h2 className="text-2xl font-bold sm:text-3xl">Send Us a Message</h2>
               <p className="mt-2 mb-8 text-muted">
                 Hiring? Use the{' '}
                 <a href="/employers#enquiry" className="font-medium text-teal-700 underline underline-offset-2">
@@ -95,7 +95,7 @@ export default function Contact() {
                 </a>
                 . Looking for a role?{' '}
                 <a href="/candidates#apply" className="font-medium text-teal-700 underline underline-offset-2">
-                  Submit your resume
+                  Submit Your Resume
                 </a>
                 .
               </p>
@@ -110,7 +110,7 @@ export default function Contact() {
           <div className="container-site">
             <div className="overflow-hidden rounded-2xl ring-1 ring-line">
               <iframe
-                title="PeopleFirst Talent Partners office location"
+                title="PeopleFirst Talent Partners Office Location"
                 src={mapEmbedUrl}
                 className="h-[420px] w-full border-0"
                 loading="lazy"
@@ -124,7 +124,7 @@ export default function Contact() {
           <div className="container-site">
             <div className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-line bg-mist px-6 py-14 text-center">
               <MapPin aria-hidden="true" className="size-6 text-muted" />
-              <p className="font-display font-semibold text-navy">Office location map</p>
+              <p className="font-display font-semibold text-navy">Office Location Map</p>
               <p className="max-w-md text-sm text-muted">A map will be added here once the office address is verified.</p>
             </div>
           </div>

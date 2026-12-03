@@ -14,7 +14,7 @@ export default function Layout() {
         href="#main"
         className="sr-only z-[60] rounded-md bg-navy px-4 py-3 text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
       >
-        Skip to content
+        Skip to Content
       </a>
       <TopBar />
       <Header />

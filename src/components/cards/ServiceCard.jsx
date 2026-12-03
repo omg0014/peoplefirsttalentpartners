@@ -23,7 +23,7 @@ export default function ServiceCard({ service, index }) {
       <h3 className="mt-6 text-lg font-semibold">{title}</h3>
       <p className="mt-3 flex-1 text-[0.95rem] leading-relaxed text-muted">{summary}</p>
       <span className="mt-6 inline-flex items-center gap-1.5 font-display text-sm font-semibold text-teal-700">
-        Learn more
+        Learn More
         <ArrowUpRight aria-hidden="true" className="size-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
       </span>
     </Link>

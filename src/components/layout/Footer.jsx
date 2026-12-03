@@ -61,7 +61,7 @@ export default function Footer() {
           </div>
 
           <div className="lg:col-span-3">
-            <h2 className="font-display text-sm font-semibold tracking-[0.14em] text-gold uppercase">Get in touch</h2>
+            <h2 className="font-display text-sm font-semibold tracking-[0.14em] text-gold uppercase">Get in Touch</h2>
             <ul className="mt-5 space-y-4 text-[0.95rem] text-white/70">
               {email && (
                 <li>
@@ -89,7 +89,7 @@ export default function Footer() {
                 <li className="leading-relaxed">
                   Official contact details will be published here once confirmed.{' '}
                   <Link to="/contact" className="inline-block py-2 text-gold underline-offset-4 hover:underline">
-                    Contact page
+                    Contact Page
                   </Link>
                 </li>
               )}

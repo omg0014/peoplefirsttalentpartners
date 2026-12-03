@@ -10,13 +10,13 @@ export default function IndustriesSection() {
       <div className="container-site">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
-            eyebrow="Industries we serve"
-            title="Across industries. Across India."
+            eyebrow="Industries We Serve"
+            title="Across Industries. Across India."
             description="We intend to support hiring across locations in India. Coverage is confirmed with each client based on the role and assignment."
           />
           <Reveal className="shrink-0">
             <Button to="/industries" variant="outline" arrow>
-              View industries
+              View Industries
             </Button>
           </Reveal>
         </div>

@@ -13,12 +13,12 @@ export default function Faqs() {
       <PageHero
         crumb="FAQs"
         eyebrow="FAQs"
-        title="Frequently asked questions"
+        title="Frequently Asked Questions"
         description="Answers to common questions from employers and candidates."
       />
       <section className="section">
         <div className="container-site max-w-4xl">
-          <DraftBanner title="Draft answers">
+          <DraftBanner title="Draft Answers">
             These answers are based on PeopleFirst's company profile and are pending final company approval.
           </DraftBanner>
           <div className="mt-14 space-y-14">
@@ -37,11 +37,11 @@ export default function Faqs() {
           </div>
           <Reveal className="mt-16 flex flex-col items-start gap-6 rounded-2xl bg-mist p-8 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <h2 className="text-xl font-bold">Still have a question?</h2>
+              <h2 className="text-xl font-bold">Still Have a Question?</h2>
               <p className="mt-1 text-muted">Get in touch and we will be glad to help.</p>
             </div>
             <Button to="/contact" variant="navy" arrow>
-              Contact us
+              Contact Us
             </Button>
           </Reveal>
         </div>

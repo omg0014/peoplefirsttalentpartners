@@ -33,13 +33,13 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit(submit)} noValidate className="space-y-5" aria-label="Contact">
       <PreviewNotice />
       <div className="grid gap-5 sm:grid-cols-2">
-        <Input label="Your name" required autoComplete="name" error={errors.name?.message} {...register('name', rules.name)} />
+        <Input label="Your Name" required autoComplete="name" error={errors.name?.message} {...register('name', rules.name)} />
         <Input label="Email" required type="email" autoComplete="email" error={errors.email?.message}
           {...register('email', rules.email(true))} />
-        <Input label="Phone number" type="tel" inputMode="tel" autoComplete="tel" placeholder="+91"
+        <Input label="Phone Number" type="tel" inputMode="tel" autoComplete="tel" placeholder="+91"
           error={errors.phone?.message}
           {...register('phone', { validate: (v) => !v || rules.phone.validate(v) })} />
-        <Select label="I am contacting you as" required options={topics} error={errors.topic?.message}
+        <Select label="I Am Contacting You As" required options={topics} error={errors.topic?.message}
           {...register('topic', { required: 'Please choose an option.' })} />
         <Textarea label="Message" required rows={5} className="sm:col-span-2" error={errors.message?.message}
           {...register('message', {
@@ -54,7 +54,7 @@ export default function ContactForm() {
         className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-navy px-7 py-4 font-display text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-navy-deep disabled:opacity-60 sm:w-auto"
       >
         <Send aria-hidden="true" className="size-4" />
-        Send message
+        Send Message
       </button>
     </form>
   )

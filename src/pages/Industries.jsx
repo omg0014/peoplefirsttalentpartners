@@ -18,8 +18,8 @@ export default function Industries() {
       />
       <PageHero
         crumb="Industries We Serve"
-        eyebrow="Industries we serve"
-        title="Across industries. Across India."
+        eyebrow="Industries We Serve"
+        title="Across Industries. Across India."
         description="PeopleFirst intends to support hiring across locations in India, with coverage confirmed for each engagement."
         image={images.mumbaiSkyline}
       />
@@ -27,8 +27,8 @@ export default function Industries() {
       <section className="section" aria-label="Industries">
         <div className="container-site">
           <SectionHeading
-            eyebrow="Industry focus"
-            title="Sectors we aim to support."
+            eyebrow="Industry Focus"
+            title="Sectors We Aim to Support."
             description="Final coverage is confirmed with each client based on the role and assignment."
           />
           <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -46,7 +46,7 @@ export default function Industries() {
           <div className="lg:col-span-5">
             <SectionHeading
               eyebrow="Functions"
-              title="Roles across the business."
+              title="Roles Across the Business."
               description="Alongside industry coverage, we aim to support hiring for common business functions."
             />
           </div>
@@ -75,13 +75,13 @@ export default function Industries() {
               <MapPinned className="size-6" strokeWidth={1.75} />
             </span>
             <div className="flex-1">
-              <h2 className="text-2xl font-bold text-white">A pan-India sourcing approach</h2>
+              <h2 className="text-2xl font-bold text-white">A Pan-India Sourcing Approach</h2>
               <p className="mt-2 leading-relaxed text-white/75">
                 Location coverage is agreed with each client, subject to assignment scope.
               </p>
             </div>
             <Button to="/employers#enquiry" variant="gold" arrow>
-              Discuss your requirement
+              Discuss Your Requirement
             </Button>
           </div>
         </Reveal>

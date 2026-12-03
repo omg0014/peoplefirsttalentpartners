@@ -128,7 +128,9 @@ function NavItem({ item, pathname }) {
                 onClick={() => setOpen(false)}
                 className="flex items-center justify-between border-t border-line bg-mist/60 px-6 py-3.5 font-display text-sm font-semibold text-teal-700 hover:text-navy"
               >
-                View all {item.label.replace(/^Our /, '').replace(/ We Serve$/, '').toLowerCase()}
+                {item.mega
+                  ? `View All ${item.label.replace(/^Our /, '').replace(/ We Serve$/, '')}`
+                  : `Visit the ${item.label.replace(/^For /, '')} Page`}
                 <ArrowRight aria-hidden="true" className="size-4" />
               </Link>
             </div>

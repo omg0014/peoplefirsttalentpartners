@@ -10,7 +10,7 @@ export default function WhyChoose() {
         <Reveal className="lg:sticky lg:top-32 lg:col-span-5 lg:self-start">
           <p className="eyebrow text-gold">Why PeopleFirst</p>
           <h2 id="why-title" className="mt-4 text-3xl leading-[1.15] font-bold text-white sm:text-4xl lg:text-[2.75rem]">
-            A recruitment partner that puts people first.
+            A Recruitment Partner That Puts People First.
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-white/75">
             Practical, founder-led recruitment support that respects the time, aspirations and needs of employers and
