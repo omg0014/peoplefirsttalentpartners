@@ -17,7 +17,17 @@ function ContactItem({ icon: Icon, label, value, href }) {
       <div className="min-w-0">
         <p className="font-display text-xs font-semibold tracking-[0.14em] text-white/60 uppercase">{label}</p>
         <div className="mt-1.5">
-          {value ? (
+          {Array.isArray(value) && value.length ? (
+            <ul className="space-y-1">
+              {value.map((v, i) => (
+                <li key={v}>
+                  <a href={href[i]} className="font-medium break-words text-white hover:text-gold">
+                    {v}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : value && !Array.isArray(value) ? (
             href ? (
               <a href={href} className="font-medium break-words text-white hover:text-gold">
                 {value}
@@ -35,7 +45,7 @@ function ContactItem({ icon: Icon, label, value, href }) {
 }
 
 export default function Contact() {
-  const { email, phone, whatsapp, address, hours, mapEmbedUrl } = site.contact
+  const { email, phones = [], whatsapp, address, hours, mapEmbedUrl } = site.contact
   return (
     <>
       <Seo title="Contact Us" description="Get in touch with PeopleFirst Talent Partners for hiring enquiries, resume submissions and partnership discussions." />
@@ -57,10 +67,10 @@ export default function Contact() {
               </svg>
               <h2 className="text-2xl font-bold text-white sm:text-3xl">Contact Details</h2>
               <p className="mt-3 leading-relaxed text-white/70">
-                Official contact details will appear here once confirmed by PeopleFirst Talent Partners.
+                Call us on the numbers below. Other details will be added once confirmed.
               </p>
               <ul className="mt-6 divide-y divide-white/10 border-t border-white/10">
-                <ContactItem icon={Phone} label="Phone" value={phone} href={phone ? `tel:${phone.replace(/\s/g, '')}` : undefined} />
+                <ContactItem icon={Phone} label="Phone" value={phones} href={phones.map((p) => `tel:${p.replace(/\s/g, '')}`)} />
                 <ContactItem icon={Mail} label="Email" value={email} href={email ? `mailto:${email}` : undefined} />
                 <ContactItem icon={MapPin} label="Office Address" value={address} />
                 <ContactItem icon={Clock} label="Business Hours" value={hours} />

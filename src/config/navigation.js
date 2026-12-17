@@ -1,7 +1,7 @@
 /**
  * Main navigation with dropdown menus (matches the proposal homepage header).
  */
-import { BriefcaseBusiness, CircleHelp, FileText, Footprints, ListChecks, Route, Sparkles } from 'lucide-react'
+import { CircleHelp, FileText, Footprints } from 'lucide-react'
 import { services } from '../data/services'
 import { industries } from '../data/industries'
 
@@ -19,16 +19,6 @@ export const navigation = [
     to: '/industries',
     mega: true,
     children: industries.map((i) => ({ label: i.name, to: `/industries#${i.id}`, icon: i.icon })),
-  },
-  {
-    label: 'For Employers',
-    to: '/employers',
-    children: [
-      { label: 'Hiring Enquiry', to: '/employers#enquiry', icon: BriefcaseBusiness },
-      { label: 'Recruitment Solutions', to: '/employers#solutions', icon: ListChecks },
-      { label: 'Why PeopleFirst', to: '/employers#benefits', icon: Sparkles },
-      { label: 'Hiring Process', to: '/employers#process', icon: Route },
-    ],
   },
   {
     label: 'For Candidates',

@@ -12,8 +12,8 @@ function initials(name) {
 }
 
 /**
- * Founder cards. Individual titles, biographies and photographs are pending
- * confirmation, so cards show names with a monogram and a clear placeholder.
+ * Founder cards. Titles come from `site.founders`; biographies and photographs
+ * are pending confirmation, so cards show names with a monogram and a clear placeholder.
  */
 export default function FoundersSection({ tone = 'mist', showHeading = true }) {
   return (
@@ -25,7 +25,7 @@ export default function FoundersSection({ tone = 'mist', showHeading = true }) {
           </div>
         )}
         <ul className={`grid gap-6 sm:grid-cols-2 ${showHeading ? 'lg:col-span-7' : 'lg:col-span-12'}`}>
-          {site.founders.map((name, i) => (
+          {site.founders.map(({ name, title }, i) => (
             <Reveal as="li" key={name} delay={i * 0.1}>
               <article className="group relative h-full overflow-hidden rounded-2xl bg-white p-8 ring-1 ring-line transition-shadow duration-500 hover:shadow-[var(--shadow-lift)]">
                 <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-br from-navy to-navy-deep" aria-hidden="true">
@@ -43,9 +43,9 @@ export default function FoundersSection({ tone = 'mist', showHeading = true }) {
                     {initials(name)}
                   </div>
                   <h3 className="mt-6 text-2xl font-bold">{name}</h3>
-                  <p className="mt-1 font-display text-sm font-semibold tracking-wide text-teal-700">Founder</p>
+                  <p className="mt-1 font-display text-sm font-semibold tracking-wide text-teal-700">{title}</p>
                   <p className="mt-5 leading-relaxed text-muted">
-                    Individual biography, designation and photograph will be added after confirmation.
+                    Biography and photograph will be added after confirmation.
                   </p>
                   <Tbc className="mt-5">Profile Pending Approval</Tbc>
                 </div>

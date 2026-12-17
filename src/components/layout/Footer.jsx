@@ -30,7 +30,7 @@ function FooterLinks({ title, links }) {
 const YEAR = new Date().getFullYear()
 
 export default function Footer() {
-  const { email, phone, address } = site.contact
+  const { email, phones = [], address } = site.contact
   return (
     <footer className="relative isolate overflow-hidden bg-navy-deep text-white">
       {/* gold sweep */}
@@ -71,21 +71,21 @@ export default function Footer() {
                   </a>
                 </li>
               )}
-              {phone && (
-                <li>
+              {phones.map((phone) => (
+                <li key={phone}>
                   <a href={`tel:${phone.replace(/\s/g, '')}`} className="inline-flex items-start gap-3 hover:text-white">
                     <Phone aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-gold" />
                     {phone}
                   </a>
                 </li>
-              )}
+              ))}
               {address && (
                 <li className="flex items-start gap-3 whitespace-pre-line">
                   <MapPin aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-gold" />
                   {address}
                 </li>
               )}
-              {!email && !phone && !address && (
+              {!email && !phones.length && !address && (
                 <li className="leading-relaxed">
                   Official contact details will be published here once confirmed.{' '}
                   <Link to="/contact" className="inline-block py-2 text-gold underline-offset-4 hover:underline">

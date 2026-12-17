@@ -61,10 +61,10 @@ src/
 
 ## Common edits
 
-- **Contact details:** fill in `src/config/site.js` → `contact`. Any value left `null` shows as "To be confirmed" on the Contact page and is hidden elsewhere. Adding `whatsapp` shows a WhatsApp button; adding `address` and `mapEmbedUrl` shows the map. Social links go in `social`.
+- **Contact details:** fill in `src/config/site.js` → `contact`. Phone numbers go in `phones` (a list; the first is the primary number, and the top bar shows the second only on wide screens). Any value left `null` shows as "To be confirmed" on the Contact page and is hidden elsewhere. Adding `whatsapp` shows a WhatsApp button; adding `address` and `mapEmbedUrl` shows the map. Social links go in `social`.
 - **Content:** edit the files in `src/data/`. Every page reads from these.
 - **Photos:** replace files in `src/assets/images/` (keep the same names), or change the imports in `src/data/images.js`.
-- **Founder profiles:** `src/components/sections/FoundersSection.jsx` (currently monograms with "Profile pending approval").
+- **Founder profiles:** names and titles are in `src/config/site.js` → `founders`; the cards are in `src/components/sections/FoundersSection.jsx` (monograms with "Profile Pending Approval" until biographies and photos arrive).
 
 ## Connecting forms later
 
@@ -100,8 +100,8 @@ Content comes from `PeopleFirst_Enhanced_Company_Profile.docx` (DOCX) and `Peopl
 
 ## Needs company approval before launch
 
-1. **Contact details:** official phone, email, office address, business hours, WhatsApp number, social profiles, map location.
-2. **Founder profiles:** designations, biographies, photographs for Tanuja Joshi and Namita Gupta.
+1. **Contact details:** phone numbers are confirmed (+91 88286 18619 and +91 98677 54093, Dec 2026). Still needed: official email, office address, business hours, WhatsApp number, social profiles, map location.
+2. **Founder profiles:** titles set as Tanuja Joshi (Founder) and Namita Gupta (Co-Founder), Dec 2026. Still needed: biographies and photographs.
 3. **Business identity:** registered legal name and establishment date (the documents say "Proposed establishment: 2026"; the site makes no "established" claim).
 4. **Industry coverage:** confirm the 10 sectors (including *Maritime & Shipping*), especially *Education & Training* (PPTX only) and the scope of *Hospitality* (DOCX says "Hospitality, travel & facilities").
 5. **Service scope:** confirm all 10 services, seniority levels and locations offered at launch. *Maritime, shipping & crewing* (ship crewing, manning, seafarer recruitment and placement, crew documentation, marine personnel coordination) was supplied by PeopleFirst in December 2026 and lightly edited for the site; please check the wording. It appears as a normal service and industry alongside the others.

@@ -10,9 +10,9 @@ import SocialIcon from '../common/SocialIcon'
  */
 export default function TopBar() {
   const email = site.contact.email ?? site.exampleContact.email
-  const phone = site.contact.phone ?? site.exampleContact.phone
+  const phones = site.contact.phones?.length ? site.contact.phones : [site.exampleContact.phone]
   const emailVerified = Boolean(site.contact.email)
-  const phoneVerified = Boolean(site.contact.phone)
+  const phoneVerified = Boolean(site.contact.phones?.length)
 
   const item = 'inline-flex items-center gap-2 py-2.5'
 
@@ -34,17 +34,22 @@ export default function TopBar() {
             </span>
           )}
           <span className="h-4 w-px bg-white/30" aria-hidden="true" />
-          {phoneVerified ? (
-            <a href={`tel:${phone.replace(/\s/g, '')}`} className={`${item} transition-colors hover:text-gold`}>
-              <Phone aria-hidden="true" className="size-4 text-white" />
-              {phone}
-            </a>
-          ) : (
-            <span className={item}>
-              <Phone aria-hidden="true" className="size-4 text-white" />
-              {phone}
+          {phones.map((phone, i) => (
+            <span key={phone} className={`items-center gap-5 ${i === 0 ? 'inline-flex' : 'hidden xl:inline-flex'}`}>
+              {i > 0 && <span className="h-4 w-px bg-white/30" aria-hidden="true" />}
+              {phoneVerified ? (
+                <a href={`tel:${phone.replace(/\s/g, '')}`} className={`${item} transition-colors hover:text-gold`}>
+                  <Phone aria-hidden="true" className="size-4 text-white" />
+                  {phone}
+                </a>
+              ) : (
+                <span className={item}>
+                  <Phone aria-hidden="true" className="size-4 text-white" />
+                  {phone}
+                </span>
+              )}
             </span>
-          )}
+          ))}
         </div>
 
         <div className="flex items-center gap-6">

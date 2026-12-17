@@ -249,12 +249,7 @@ export default function Header() {
           </ul>
         </nav>
 
-        <div className="flex items-center gap-3">
-          <span className="hidden sm:block">
-            <Button to="/contact" variant="gold" size="sm" arrow>
-              Let&apos;s Connect
-            </Button>
-          </span>
+        <div className="flex items-center gap-3 xl:hidden">
           <button
             ref={toggleRef}
             type="button"

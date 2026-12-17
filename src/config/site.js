@@ -13,11 +13,14 @@ export const site = {
   brandLine: 'People First. Partnerships Always.',
   description:
     'A people-centred recruitment and talent acquisition consultancy with a pan-India hiring approach.',
-  founders: ['Tanuja Joshi', 'Namita Gupta'],
+  founders: [
+    { name: 'Tanuja Joshi', title: 'Founder' },
+    { name: 'Namita Gupta', title: 'Co-Founder' },
+  ],
 
   contact: {
     email: null, // e.g. 'hello@example.com'
-    phone: null, // e.g. '+91 00000 00000'
+    phones: ['+91 88286 18619', '+91 98677 54093'], // confirmed by PeopleFirst (Dec 2026); first is primary
     whatsapp: null, // international format without '+', e.g. '910000000000'
     address: null, // multi-line string once the office address is verified
     hours: null, // e.g. 'Monday to Saturday, 10:00–18:30 IST'
@@ -29,6 +32,7 @@ export const site = {
    * homepage in the brand proposal (PPTX slide 9). They are NOT verified, so
    * they render as plain text (no mailto:/tel: links). Once real details are
    * set in `contact` above, the top bar uses those instead, as links.
+   * (Phone numbers are now confirmed, so only the example email is still used.)
    */
   exampleContact: {
     email: 'hello@peoplefirsttalentpartners.com',
