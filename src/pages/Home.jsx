@@ -8,7 +8,6 @@ import ServicesOverview from '../components/sections/ServicesOverview'
 import IndustryMarquee from '../components/sections/IndustryMarquee'
 import IndustriesSection from '../components/sections/IndustriesSection'
 import WhyChoose from '../components/sections/WhyChoose'
-import ProcessSection from '../components/sections/ProcessSection'
 import FoundersSection from '../components/sections/FoundersSection'
 import FinalCta from '../components/sections/FinalCta'
 
@@ -26,9 +25,8 @@ export default function Home() {
       <IndustryMarquee />
       <IndustriesSection />
       <WhyChoose />
-      <ProcessSection />
-      <FoundersSection />
       <FinalCta />
+      <FoundersSection />
     </>
   )
 }
