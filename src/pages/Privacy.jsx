@@ -69,7 +69,7 @@ const sections = [
 export default function Privacy() {
   return (
     <>
-      <Seo title="Privacy Policy (Draft)" description="Draft privacy policy layout for PeopleFirst Talent Partners, pending company approval." />
+      <Seo title="Privacy Policy (Draft)" description="Draft privacy policy layout for PeopleFirst Talent Partners, pending company approval." noindex />
       <PageHero
         crumb="Privacy Policy"
         eyebrow="Privacy Policy"

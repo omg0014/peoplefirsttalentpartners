@@ -9,6 +9,7 @@
 export const site = {
   name: 'PeopleFirst Talent Partners',
   shortName: 'PeopleFirst',
+  url: 'https://www.peoplefirsttalentpartners.com', // live domain (Dec 2026); used for canonical links and sharing previews
   tagline: 'Connecting Talent. Creating Futures.',
   brandLine: 'People First. Partnerships Always.',
   description:

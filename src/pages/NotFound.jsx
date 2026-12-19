@@ -5,7 +5,7 @@ import BrandArcs from '../components/common/BrandArcs'
 export default function NotFound() {
   return (
     <>
-      <Seo title="Page Not Found" />
+      <Seo title="Page Not Found" noindex />
       <section className="relative isolate overflow-hidden bg-mist py-28 sm:py-36">
         <BrandArcs className="absolute -bottom-40 -left-32 -z-10 w-[640px]" />
         <div className="container-site text-center">
