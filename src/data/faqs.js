@@ -35,10 +35,10 @@ export const faqGroups = [
     items: [
       {
         q: 'What should I share with PeopleFirst?',
-        a: 'Your resume, preferred roles, preferred location, experience and availability.',
+        a: 'Your experience, preferred roles, preferred location and availability. We ask for your resume by email when there is a relevant opportunity.',
       },
       {
-        q: 'What happens after I share my resume?',
+        q: 'What happens after I share my details?',
         a: 'When a potential match exists, we aim to share relevant opportunity information and coordinate interviews with the prospective employer. We aim to keep communication professional and relevant throughout the recruitment journey.',
       },
       {
@@ -46,8 +46,8 @@ export const faqGroups = [
         a: 'We intend to support hiring across industries including manufacturing and engineering, IT and IT services, BFSI, healthcare and pharmaceuticals, retail and e-commerce, logistics and supply chain, hospitality, education and training, and construction and infrastructure. Coverage is confirmed with each client.',
       },
       {
-        q: 'Can I submit my resume online today?',
-        a: 'The resume form on this website is being prepared. Online submission will be enabled once secure resume handling is in place, and this page will be updated when it is.',
+        q: 'Do I need to upload my resume?',
+        a: 'No. Share your details using the form on the For Candidates page. If your profile matches a suitable opportunity, we will email you to ask for your resume.',
       },
     ],
   },

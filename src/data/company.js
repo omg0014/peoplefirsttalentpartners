@@ -139,7 +139,7 @@ export const employerExchange = {
 }
 
 export const candidateExchange = {
-  share: 'Resume, preferred roles, location, experience and availability.',
+  share: 'Your experience, preferred roles, location and availability. No resume needed now: if your profile matches a suitable opportunity, we will ask for it by email.',
   expect: 'Relevant opportunity communication and interview coordination when a potential match exists.',
 }
 

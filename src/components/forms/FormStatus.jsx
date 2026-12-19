@@ -1,70 +1,97 @@
 import { useEffect, useRef } from 'react'
-import { Info, RotateCcw, SquarePen } from 'lucide-react'
+import { CircleAlert, CircleCheck, RotateCcw, SquarePen } from 'lucide-react'
+import { site } from '../../config/site'
+import EmailText from '../common/EmailText'
 
-/** Notice shown before submitting: forms are a preview in this phase. */
-export function PreviewNotice({ children }) {
+/**
+ * Hidden "website" field that people never see. Bots that fill every field
+ * fill this one too, and the server quietly drops those submissions.
+ */
+export function Honeypot({ register }) {
   return (
-    <div className="flex items-start gap-3 rounded-lg border border-gold/40 bg-gold-soft px-4 py-3.5 text-sm leading-relaxed text-ink/80">
-      <Info aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-gold-700" />
-      <p>
-        {children ?? (
-          <>
-            <strong className="font-semibold text-navy">Preview form.</strong> Online submission is not live yet, so
-            details entered here are not sent or stored.
-          </>
-        )}
-      </p>
+    <div aria-hidden="true" className="absolute -left-[9999px] size-px overflow-hidden">
+      <label>
+        Leave this field empty
+        <input type="text" tabIndex={-1} autoComplete="off" {...register('website')} />
+      </label>
     </div>
   )
 }
 
-/**
- * Shown after a form passes validation. In this phase the submission service
- * is not connected, so the message says plainly that nothing was sent.
- */
-export function SubmissionResult({ result, onEdit, onReset, extra }) {
+const failureText = {
+  invalid: 'Some details could not be accepted. Please check the form and try again.',
+}
+
+/** Shown after submitting: a thank-you when the email was sent, otherwise an honest error with other ways to reach us. */
+export function SubmissionResult({ result, onEdit, onReset, sentText }) {
   const ref = useRef(null)
   useEffect(() => {
-    ref.current?.focus()
+    // The panel is shorter than the form it replaces, so bring it into view (below the sticky header).
+    ref.current?.scrollIntoView({ block: 'center' })
+    ref.current?.focus({ preventScroll: true })
   }, [])
 
-  const notConnected = result?.status === 'not_connected'
+  const sent = result?.ok
+  const { email, phones = [] } = site.contact
   return (
     <div
       ref={ref}
       tabIndex={-1}
-      role="status"
+      role={sent ? 'status' : 'alert'}
       className="rounded-xl border border-line bg-white p-7 text-center outline-none sm:p-10"
     >
-      <span className="mx-auto inline-flex size-14 items-center justify-center rounded-full bg-gold-soft text-gold-700">
-        <Info aria-hidden="true" className="size-6" />
+      <span
+        className={`mx-auto inline-flex size-14 items-center justify-center rounded-full ${sent ? 'bg-teal/10 text-teal-700' : 'bg-red-50 text-red-700'}`}
+      >
+        {sent ? <CircleCheck aria-hidden="true" className="size-6" /> : <CircleAlert aria-hidden="true" className="size-6" />}
       </span>
-      <h3 className="mt-5 text-xl font-bold sm:text-2xl">
-        {notConnected ? 'Your details are complete, but not sent' : 'Something went wrong'}
-      </h3>
+      <h3 className="mt-5 text-xl font-bold sm:text-2xl">{sent ? 'Thank you, we have received it' : 'Your form was not sent'}</h3>
       <p className="mx-auto mt-3 max-w-md leading-relaxed text-muted">
-        {notConnected
-          ? 'Online submission has not been connected yet, so this form has not been sent and nothing has been stored. It will go live once secure form handling is set up.'
-          : 'The form could not be processed. Please try again.'}
+        {sent
+          ? (sentText ?? 'Our team will review your details and get back to you.')
+          : (failureText[result?.status] ??
+            'Something went wrong on our side. Please try again in a moment, or contact us directly.')}
       </p>
-      {extra && <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-muted">{extra}</p>}
+      {!sent && (email || phones[0]) && (
+        <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-muted">
+          {email && (
+            <>
+              Email{' '}
+              <a href={`mailto:${email}`} className="font-medium text-teal-700 underline underline-offset-2">
+                <EmailText email={email} />
+              </a>
+            </>
+          )}
+          {email && phones[0] && ' or call '}
+          {!email && phones[0] && 'Call '}
+          {phones[0] && (
+            <a href={`tel:${phones[0].replace(/\s/g, '')}`} className="font-medium whitespace-nowrap text-teal-700 underline underline-offset-2">
+              {phones[0]}
+            </a>
+          )}
+          .
+        </p>
+      )}
       <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-        <button
-          type="button"
-          onClick={onEdit}
-          className="inline-flex items-center justify-center gap-2 rounded-md bg-navy px-5 py-3 font-display text-sm font-semibold text-white transition-colors hover:bg-navy-deep"
-        >
-          <SquarePen aria-hidden="true" className="size-4" />
-          Back to My Details
-        </button>
-        <button
-          type="button"
-          onClick={onReset}
-          className="inline-flex items-center justify-center gap-2 rounded-md border border-line px-5 py-3 font-display text-sm font-semibold text-navy transition-colors hover:border-navy"
-        >
-          <RotateCcw aria-hidden="true" className="size-4" />
-          Clear the Form
-        </button>
+        {sent ? (
+          <button
+            type="button"
+            onClick={onReset}
+            className="inline-flex items-center justify-center gap-2 rounded-md bg-navy px-5 py-3 font-display text-sm font-semibold text-white transition-colors hover:bg-navy-deep"
+          >
+            <RotateCcw aria-hidden="true" className="size-4" />
+            Send Another
+          </button>
+        ) : (
+          <button
+            type="button"
+            onClick={onEdit}
+            className="inline-flex items-center justify-center gap-2 rounded-md bg-navy px-5 py-3 font-display text-sm font-semibold text-white transition-colors hover:bg-navy-deep"
+          >
+            <SquarePen aria-hidden="true" className="size-4" />
+            Back to My Details
+          </button>
+        )}
       </div>
     </div>
   )

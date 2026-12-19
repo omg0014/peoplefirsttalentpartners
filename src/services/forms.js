@@ -1,38 +1,32 @@
 /**
- * Form submission service — FRONTEND ONLY.
+ * Form submission service.
  *
- * No backend, email or storage is connected in this phase. `submitForm`
- * resolves with `{ ok: false, status: 'not_connected' }` so the UI can be
- * honest that nothing was sent. To go live later, set FORMS_CONNECTED to
- * true and implement the request below (e.g. POST multipart/form-data to an
- * API endpoint). No UI component needs to change.
+ * Every form posts multipart/form-data to /api/submit (api/submit.js, a
+ * Vercel function), which emails it to the company Gmail. Nothing is stored
+ * on the server. Resumes are not uploaded: the team asks for them by email.
+ *
+ * Results: { ok: true, status: 'sent' } or { ok: false, status: 'error' |
+ * 'not_configured' | 'invalid' }.
  */
-export const FORMS_CONNECTED = false
-
-export const RESUME_RULES = {
-  maxBytes: 5 * 1024 * 1024,
-  extensions: ['pdf', 'doc', 'docx'],
-  mimeTypes: [
-    'application/pdf',
-    'application/msword',
-    'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
-  ],
-}
-
 /**
  * @param {'employer-enquiry' | 'candidate-application' | 'contact'} formType
  * @param {Record<string, unknown>} values
  */
 export async function submitForm(formType, values) {
-  if (!FORMS_CONNECTED) {
-    return { ok: false, status: 'not_connected', formType }
+  const body = new FormData()
+  body.append('formType', formType)
+  for (const [key, value] of Object.entries(values)) {
+    if (value == null || value === '') continue
+    body.append(key, String(value))
   }
 
-  // Future integration point, for example:
-  // const body = new FormData()
-  // Object.entries(values).forEach(([k, v]) => v != null && body.append(k, v))
-  // const res = await fetch(`${import.meta.env.VITE_API_URL}/forms/${formType}`, { method: 'POST', body })
-  // return res.ok ? { ok: true, status: 'sent' } : { ok: false, status: 'error' }
-  void values
-  return { ok: false, status: 'not_connected', formType }
+  let res
+  try {
+    res = await fetch('/api/submit', { method: 'POST', body })
+  } catch {
+    return { ok: false, status: 'error' } // offline or network failure
+  }
+  const data = await res.json().catch(() => null)
+  if (res.ok && data?.ok) return { ok: true, status: 'sent' }
+  return { ok: false, status: data?.status ?? 'error' }
 }

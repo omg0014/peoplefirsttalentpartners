@@ -34,7 +34,7 @@ const benefits = [
 ]
 
 const journey = [
-  { title: 'Share Your Profile', text: 'Send your resume, preferred roles, location, experience and availability.' },
+  { title: 'Share Your Profile', text: 'Share your experience, preferred roles, location and availability.' },
   { title: 'Profile Understanding', text: 'We understand your background, preferences and career goals.' },
   { title: 'Relevant Opportunities', text: 'When a potential match exists, we share relevant opportunity details.' },
   { title: 'Interview Coordination', text: 'We coordinate interviews with prospective employers and share updates.' },
@@ -46,7 +46,7 @@ export default function Candidates() {
     <>
       <Seo
         title="For Candidates"
-        description="Explore opportunities aligned with your experience, interests and career direction. Share your resume with PeopleFirst Talent Partners."
+        description="Explore opportunities aligned with your experience, interests and career direction. Share your profile with PeopleFirst Talent Partners."
       />
       <PageHero
         crumb="For Candidates"
@@ -116,7 +116,7 @@ export default function Candidates() {
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-4">
             <Reveal className="lg:sticky lg:top-32">
-              <p className="eyebrow text-gold-700">Resume Submission</p>
+              <p className="eyebrow text-gold-700">Candidate Details</p>
               <h2 id="apply-title" className="mt-4 text-3xl leading-[1.15] font-bold sm:text-4xl">
                 Share Your Profile With Us.
               </h2>

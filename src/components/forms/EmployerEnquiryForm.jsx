@@ -2,7 +2,7 @@ import { useForm } from 'react-hook-form'
 import { Send } from 'lucide-react'
 import { Input, Select, Textarea } from './fields'
 import { rules } from '../../services/validation'
-import { PreviewNotice, SubmissionResult } from './FormStatus'
+import { Honeypot, SubmissionResult } from './FormStatus'
 import { useFormSubmission } from '../../hooks/useFormSubmission'
 import { industries } from '../../data/industries'
 
@@ -32,6 +32,7 @@ export default function EmployerEnquiryForm() {
     return (
       <SubmissionResult
         result={result}
+        sentText="Your hiring requirement has reached our team. We will get in touch to discuss it."
         onEdit={resetResult}
         onReset={() => {
           reset(defaultValues)
@@ -42,7 +43,7 @@ export default function EmployerEnquiryForm() {
 
   return (
     <form onSubmit={handleSubmit(submit)} noValidate className="space-y-6" aria-label="Hiring enquiry">
-      <PreviewNotice />
+      <Honeypot register={register} />
       <div className="grid gap-5 sm:grid-cols-2">
         <Input label="Company Name" required autoComplete="organization" error={errors.companyName?.message}
           {...register('companyName', rules.name)} />

@@ -17,7 +17,7 @@ const panels = [
   {
     icon: FileText,
     title: 'Exploring Your Next Opportunity?',
-    text: 'Share your experience, resume and career preferences so we can connect you when a relevant role exists.',
+    text: 'Share your experience and career preferences so we can connect you when a relevant role exists.',
     cta: { label: 'Submit Your Resume', to: '/candidates#apply' },
     image: images.candidatesCareer,
     overlay: 'from-teal-700 via-teal-700/90 to-teal-700/60',

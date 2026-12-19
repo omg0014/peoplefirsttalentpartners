@@ -2,7 +2,7 @@
 
 Marketing website for **PeopleFirst Talent Partners**: *Connecting Talent. Creating Futures.*
 
-This is **frontend only**. There is no backend, database, email or file storage. The forms validate input but **do not send or store anything**, and they say so on screen.
+A React site with one small serverless function: the forms are emailed to the company Gmail (see **Form emails**). There is no database or file storage.
 
 ## Tech stack
 
@@ -49,10 +49,10 @@ src/
     layout/          TopBar, Header (with mobile drawer), Footer, Layout
     sections/        homepage sections (hero, services, audiences, industries, process…)
     cards/           ServiceCard, IndustryCard, ValueCard
-    forms/           field kit, FileUpload, Employer/Candidate/Contact forms, status panels
+    forms/           field kit, Employer/Candidate/Contact forms, status panels
   services/
-    forms.js         submission stub: the single integration point for a future backend
-    validation.js    shared validation rules and resume file checks
+    forms.js         sends forms to /api/submit
+    validation.js    shared validation rules
   hooks/             useFormSubmission
   pages/             Home, About, Services, Industries, Employers, Candidates, Contact, Privacy, Faqs, NotFound
   routes/            AppRoutes (inner pages are code-split)
@@ -66,9 +66,15 @@ src/
 - **Photos:** replace files in `src/assets/images/` (keep the same names), or change the imports in `src/data/images.js`.
 - **Founder profiles:** names and titles are in `src/config/site.js` → `founders`; the cards are in `src/components/sections/FoundersSection.jsx` (monograms with "Profile Pending Approval" until biographies and photos arrive).
 
-## Connecting forms later
+## Form emails
 
-All three forms call `submitForm()` in `src/services/forms.js`, which currently returns `{ status: 'not_connected' }`. To go live, implement the request there (an example is in the comments) and set `FORMS_CONNECTED = true`. No UI component needs to change. Resume files arrive as a `File` object in `values.resume`, ready for `FormData`.
+All three forms (contact, hiring enquiry, candidate details) post to `/api/submit` (`api/submit.js`, a Vercel function). It checks the fields again on the server and emails the submission to the company Gmail through Gmail SMTP. Candidates do not upload resumes; the team asks for them by email (the candidate form therefore requires an email address). Nothing is stored on a server. Replying to the email answers the sender directly when they gave an email address.
+
+- **Settings (Vercel → Project → Settings → Environment Variables):** `GMAIL_USER` (the Gmail address) and `GMAIL_APP_PASSWORD` (a 16-character Google App Password; needs 2-Step Verification on that Google account). Optional `FORMS_TO` sends to a different inbox. Redeploy after changing them. Never commit them.
+- **Testing locally:** put the same two values in `.env.local` (git-ignored), then `npm run dev`. A small plugin in `vite.config.js` runs the function locally.
+- **Limits:** Gmail allows about 500 emails a day.
+- **Spam:** a hidden "website" field catches simple bots; their submissions are dropped silently.
+- If the settings are missing or Gmail rejects the login, the form says plainly that it was **not sent** and shows the email and phone number instead.
 
 ## Brand system
 
@@ -111,5 +117,5 @@ Content comes from `PeopleFirst_Enhanced_Company_Profile.docx` (DOCX) and `Peopl
 9. **Copy written for the site:** a few headings and connecting sentences (e.g. "Hiring is about people before it is about positions.", the candidate journey steps). None of them claim facts, but they should be approved.
 10. **Photography:** free-licence Unsplash images as placeholders (the maritime photos were chosen without visible shipping-line logos); replace with approved or brand photography if available.
 11. **Commercial terms:** none shown (the site says terms are agreed per engagement).
-12. **Form handling:** secure backend, email notifications, resume storage and consent records still to be built.
+12. **Form handling:** forms are emailed to the company Gmail (Dec 2026); resumes are requested by email afterwards. Retention and deletion of those emails, and the privacy policy that describes them, still need to be agreed.
 13. **Credibility assets:** no client logos, testimonials or placement statistics are shown; add them only when verified and authorised.

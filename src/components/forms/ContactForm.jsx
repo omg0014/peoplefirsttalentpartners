@@ -2,7 +2,7 @@ import { useForm } from 'react-hook-form'
 import { Send } from 'lucide-react'
 import { Input, Select, Textarea } from './fields'
 import { rules } from '../../services/validation'
-import { PreviewNotice, SubmissionResult } from './FormStatus'
+import { Honeypot, SubmissionResult } from './FormStatus'
 import { useFormSubmission } from '../../hooks/useFormSubmission'
 
 const topics = ['I am an employer looking to hire', 'I am a candidate', 'Partnership enquiry', 'Other']
@@ -21,6 +21,7 @@ export default function ContactForm() {
     return (
       <SubmissionResult
         result={result}
+        sentText="Your message has reached our team. We will get back to you soon."
         onEdit={resetResult}
         onReset={() => {
           reset(defaultValues)
@@ -31,7 +32,7 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit(submit)} noValidate className="space-y-5" aria-label="Contact">
-      <PreviewNotice />
+      <Honeypot register={register} />
       <div className="grid gap-5 sm:grid-cols-2">
         <Input label="Your Name" required autoComplete="name" error={errors.name?.message} {...register('name', rules.name)} />
         <Input label="Email" required type="email" autoComplete="email" error={errors.email?.message}
