@@ -3,6 +3,7 @@ import Seo from '../components/common/Seo'
 import PageHero from '../components/common/PageHero'
 import Reveal from '../components/common/Reveal'
 import Tbc from '../components/common/Tbc'
+import EmailText from '../components/common/EmailText'
 import Button from '../components/common/Button'
 import ContactForm from '../components/forms/ContactForm'
 import { images } from '../data/images'
@@ -30,7 +31,7 @@ function ContactItem({ icon: Icon, label, value, href }) {
           ) : value && !Array.isArray(value) ? (
             href ? (
               <a href={href} className="font-medium break-words text-white hover:text-gold">
-                {value}
+                {href.startsWith('mailto:') ? <EmailText email={value} /> : value}
               </a>
             ) : (
               <p className="font-medium whitespace-pre-line text-white">{value}</p>
@@ -67,7 +68,7 @@ export default function Contact() {
               </svg>
               <h2 className="text-2xl font-bold text-white sm:text-3xl">Contact Details</h2>
               <p className="mt-3 leading-relaxed text-white/70">
-                Call us on the numbers below. Other details will be added once confirmed.
+                Call or email us using the details below. Other details will be added once confirmed.
               </p>
               <ul className="mt-6 divide-y divide-white/10 border-t border-white/10">
                 <ContactItem icon={Phone} label="Phone" value={phones} href={phones.map((p) => `tel:${p.replace(/\s/g, '')}`)} />

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react'
 import Logo from '../common/Logo'
 import { footerNav, site } from '../../config/site'
+import EmailText from '../common/EmailText'
 
 function FooterLinks({ title, links }) {
   return (
@@ -65,9 +66,11 @@ export default function Footer() {
             <ul className="mt-5 space-y-4 text-[0.95rem] text-white/70">
               {email && (
                 <li>
-                  <a href={`mailto:${email}`} className="inline-flex items-start gap-3 hover:text-white">
+                  <a href={`mailto:${email}`} className="inline-flex max-w-full items-start gap-3 hover:text-white">
                     <Mail aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-gold" />
-                    {email}
+                    <span className="min-w-0">
+                      <EmailText email={email} />
+                    </span>
                   </a>
                 </li>
               )}

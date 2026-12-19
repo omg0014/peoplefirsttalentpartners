@@ -318,7 +318,7 @@ export default function Header() {
               </nav>
               <div className="space-y-3 border-t border-line p-6">
                 <Button to="/employers#enquiry" variant="navy" className="w-full" arrow>
-                  Hire Talent
+                  Partner With Us
                 </Button>
                 <Button to="/candidates#apply" variant="teal" className="w-full" arrow>
                   Submit Your Resume

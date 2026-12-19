@@ -1,40 +1,40 @@
 import { motion } from 'framer-motion'
-import Button from '../common/Button'
 import { images } from '../../data/images'
+import { mission, vision } from '../../data/company'
 
 const ease = [0.22, 1, 0.36, 1]
 
 const panels = [
   {
-    id: 'for-employers',
-    title: 'For Employers',
-    lines: ['Looking for the right talent?', 'Let us help you find the best professionals.'],
-    cta: { label: 'Partner With Us', to: '/employers', variant: 'gold' },
+    id: 'our-vision',
+    title: 'Our Vision',
+    text: vision,
     image: images.employersBuilding,
     imageAlt: 'Modern glass office towers',
     tint: 'from-navy/0 via-navy/80 to-navy',
+    mobileTint: 'max-sm:bg-navy/85',
     bg: 'bg-navy',
     from: -50,
     pos: 'object-center',
   },
   {
-    id: 'for-candidates',
-    title: 'For Candidates',
-    lines: ['Looking for your next career opportunity?', 'Explore meaningful opportunities with us.'],
-    cta: { label: 'Explore Careers', to: '/candidates', variant: 'white' },
+    id: 'our-mission',
+    title: 'Our Mission',
+    text: mission,
     image: images.candidateSkyline,
     imageAlt: 'A professional in a suit looking out over a city skyline',
     tint: 'from-teal-700/0 via-teal-700/80 to-teal-700',
+    mobileTint: 'max-sm:bg-teal-700/85',
     bg: 'bg-teal-700',
     from: 50,
     pos: 'object-[12%_center]',
   },
 ]
 
-/** Dedicated For Employers / For Candidates pathways (proposal homepage). */
-export default function AudiencePanels() {
+/** Our Vision / Our Mission panels (wording from the Company Profile, as in the brochure). Sits below About Us. */
+export default function VisionMission() {
   return (
-    <section className="pt-8 pb-4 sm:pt-10 lg:pt-4 lg:pb-2" aria-label="Choose your pathway">
+    <section className="pt-2 pb-12 sm:pb-14 lg:pt-3 lg:pb-12" aria-label="Our vision and mission">
       <div className="container-site grid gap-6 lg:grid-cols-2 lg:gap-5">
         {panels.map((p) => (
           <motion.article
@@ -44,7 +44,7 @@ export default function AudiencePanels() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.9, ease }}
-            className={`group relative isolate flex min-h-[230px] overflow-hidden rounded-3xl lg:min-h-[176px] ${p.bg} text-white shadow-[0_24px_50px_-24px_rgb(20_43_73/0.6)]`}
+            className={`group relative isolate flex min-h-[230px] overflow-hidden rounded-3xl lg:min-h-[190px] ${p.bg} text-white shadow-[0_24px_50px_-24px_rgb(20_43_73/0.6)]`}
           >
             {/* photo area: overflow-hidden keeps the hover zoom inside its own box */}
             <div className="absolute inset-y-0 left-0 -z-10 w-full overflow-hidden sm:w-[42%] lg:w-[32%]">
@@ -56,7 +56,7 @@ export default function AudiencePanels() {
                 className={`size-full object-cover ${p.pos} transition-transform duration-[1.2s] ease-[var(--ease-brand)] will-change-transform group-hover:scale-[1.06]`}
               />
               {/* fade into the panel colour; sits above the photo and never moves */}
-              <div className={`absolute inset-0 bg-gradient-to-r ${p.tint} max-sm:bg-none max-sm:bg-black/45`} />
+              <div className={`absolute inset-0 bg-gradient-to-r ${p.tint} max-sm:bg-none ${p.mobileTint}`} />
             </div>
             {/* soft light sweep across the panel on hover (behind the text) */}
             <div
@@ -70,16 +70,7 @@ export default function AudiencePanels() {
             />
             <div className="ml-auto flex w-full min-w-0 flex-col justify-center gap-0 p-7 sm:w-[58%] sm:py-9 sm:pr-8 sm:pl-9 lg:w-[68%] lg:py-5 lg:pr-6 lg:pl-8 xl:pl-9">
               <h2 className="text-[1.6rem] leading-tight font-bold text-white sm:text-[1.75rem] sm:whitespace-nowrap lg:text-[1.55rem] xl:text-[1.75rem]">{p.title}</h2>
-              <p className="mt-3 text-[1rem] leading-relaxed text-white/90 lg:mt-1.5 lg:text-[0.92rem]">
-                {p.lines[0]}
-                <br />
-                {p.lines[1]}
-              </p>
-              <div className="mt-6 lg:mt-3.5">
-                <Button to={p.cta.to} variant={p.cta.variant} size="sm" arrow>
-                  {p.cta.label}
-                </Button>
-              </div>
+              <p className="mt-3 text-[1rem] leading-relaxed text-white/90 lg:mt-2 lg:text-[0.95rem] [text-wrap:wrap]">{p.text}</p>
             </div>
           </motion.article>
         ))}

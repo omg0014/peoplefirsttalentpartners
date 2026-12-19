@@ -19,7 +19,7 @@ export const site = {
   ],
 
   contact: {
-    email: null, // e.g. 'hello@example.com'
+    email: 'peoplefirsttalentpartners@gmail.com', // confirmed by PeopleFirst (Dec 2026)
     phones: ['+91 88286 18619', '+91 98677 54093'], // confirmed by PeopleFirst (Dec 2026); first is primary
     whatsapp: null, // international format without '+', e.g. '910000000000'
     address: null, // multi-line string once the office address is verified
@@ -32,7 +32,7 @@ export const site = {
    * homepage in the brand proposal (PPTX slide 9). They are NOT verified, so
    * they render as plain text (no mailto:/tel: links). Once real details are
    * set in `contact` above, the top bar uses those instead, as links.
-   * (Phone numbers are now confirmed, so only the example email is still used.)
+   * (Phone numbers and email are now confirmed, so these examples are no longer shown.)
    */
   exampleContact: {
     email: 'hello@peoplefirsttalentpartners.com',

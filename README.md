@@ -100,7 +100,7 @@ Content comes from `PeopleFirst_Enhanced_Company_Profile.docx` (DOCX) and `Peopl
 
 ## Needs company approval before launch
 
-1. **Contact details:** phone numbers are confirmed (+91 88286 18619 and +91 98677 54093, Dec 2026). Still needed: official email, office address, business hours, WhatsApp number, social profiles, map location.
+1. **Contact details:** phone numbers (+91 88286 18619 and +91 98677 54093) and email (peoplefirsttalentpartners@gmail.com) are confirmed, Dec 2026. Still needed: office address, business hours, WhatsApp number, social profiles, map location.
 2. **Founder profiles:** titles set as Tanuja Joshi (Founder) and Namita Gupta (Co-Founder), Dec 2026. Still needed: biographies and photographs.
 3. **Business identity:** registered legal name and establishment date (the documents say "Proposed establishment: 2026"; the site makes no "established" claim).
 4. **Industry coverage:** confirm the 10 sectors (including *Maritime & Shipping*), especially *Education & Training* (PPTX only) and the scope of *Hospitality* (DOCX says "Hospitality, travel & facilities").

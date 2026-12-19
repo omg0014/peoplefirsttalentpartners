@@ -1,8 +1,8 @@
 import Seo from '../components/common/Seo'
 import HomeHero from '../components/sections/HomeHero'
 import ServicesStrip from '../components/sections/ServicesStrip'
-import AudiencePanels from '../components/sections/AudiencePanels'
 import AboutStrip from '../components/sections/AboutStrip'
+import VisionMission from '../components/sections/VisionMission'
 import PillarsBand from '../components/sections/PillarsBand'
 import ServicesOverview from '../components/sections/ServicesOverview'
 import IndustryMarquee from '../components/sections/IndustryMarquee'
@@ -19,8 +19,8 @@ export default function Home() {
       <Seo description="PeopleFirst Talent Partners connects businesses with exceptional talent and helps professionals achieve their career goals. Recruitment built around people, powered by partnership." />
       <HomeHero />
       <ServicesStrip />
-      <AudiencePanels />
       <AboutStrip />
+      <VisionMission />
       <PillarsBand />
       <ServicesOverview />
       <IndustryMarquee />

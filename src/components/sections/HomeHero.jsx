@@ -85,7 +85,7 @@ export default function HomeHero() {
           </motion.p>
           <motion.div {...fadeUp(0.75)} className="mt-9 lg:mt-7 flex flex-col gap-3 sm:flex-row [&>*]:w-full sm:[&>*]:w-auto">
             <Button to="/employers#enquiry" variant="navy" size="lg" arrow>
-              Hire Talent
+              Partner With Us
             </Button>
             <Button to="/candidates#apply" variant="teal" size="lg" arrow>
               Submit Your Resume
